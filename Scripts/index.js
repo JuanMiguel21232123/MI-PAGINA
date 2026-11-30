@@ -51,7 +51,7 @@
     pr_h2: "A clear price, with no surprises.",
     pr_first: "Quote",
     pr_amount: "Tailored to you",
-    pr_was: "The price depends on what you need and where you are. <b>Get in touch</b> and we’ll send you a proposal.",
+    pr_was: "Tell us what you need. <b>Get in touch</b> and we’ll send you a proposal.",
     pr_cta: "Request a quote",
     inc_label: "What the plan includes",
     inc1: "<b>Maintenance and support</b> for as long as your site is active.",
