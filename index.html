@@ -12,6 +12,8 @@
   <link rel="canonical" href="https://vortex-innovation-studio.pages.dev/">
   <link rel="alternate" hreflang="es-CO" href="https://vortex-innovation-studio.pages.dev/">
   <link rel="alternate" hreflang="es" href="https://vortex-innovation-studio.pages.dev/">
+  <link rel="alternate" hreflang="en" href="https://vortex-innovation-studio.pages.dev/">
+  <link rel="alternate" hreflang="en-US" href="https://vortex-innovation-studio.pages.dev/">
   <link rel="alternate" hreflang="x-default" href="https://vortex-innovation-studio.pages.dev/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -261,19 +263,20 @@
 <body>
   <header class="site">
     <div class="wrap bar">
-      <a class="brand" href="#inicio" aria-label="Vortex Innovation Studio, inicio">
+      <a class="brand" href="#inicio" aria-label="Vortex Innovation Studio, inicio" data-i18n-attr="aria-label:brandlabel">
         <b>VORTEX</b>
         <span>Innovation Studio</span>
       </a>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">MENÚ</button>
-      <nav class="links" id="menu" aria-label="Navegación principal">
-        <a class="nav" href="#inicio">Inicio</a>
-        <a class="nav" href="#quienes-somos">Quiénes somos</a>
-        <a class="nav" href="#servicios">Servicios</a>
-        <a class="nav" href="#precios">Precios</a>
-        <a class="nav" href="#portafolio">Portafolio</a>
-        <a class="btn" href="#contacto">Contacto</a>
+      <nav class="links" id="menu" aria-label="Navegación principal" data-i18n-attr="aria-label:navlabel">
+        <a class="nav" href="#inicio" data-i18n="nav_home">Inicio</a>
+        <a class="nav" href="#quienes-somos" data-i18n="nav_about">Quiénes somos</a>
+        <a class="nav" href="#servicios" data-i18n="nav_services">Servicios</a>
+        <a class="nav" href="#precios" data-i18n="nav_pricing">Precios</a>
+        <a class="nav" href="#portafolio" data-i18n="nav_portfolio">Portafolio</a>
+        <a class="btn" href="#contacto" data-i18n="nav_contact">Contacto</a>
       </nav>
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Switch to English">EN</button>
     </div>
   </header>
 
@@ -294,12 +297,12 @@
         </g>
       </svg>
       <div class="wrap">
-        <p class="eyebrow">DISEÑO Y DESARROLLO WEB</p>
-        <h1>Tu negocio merece una página <em>a su altura.</em></h1>
-        <p class="hero-text">En Vortex Innovation Studio creamos páginas web con carácter propio para negocios que quieren mostrarse mejor y recibir pedidos y reservas sin complicaciones.</p>
+        <p class="eyebrow" data-i18n="hero_eyebrow">DISEÑO Y DESARROLLO WEB</p>
+        <h1 data-i18n="hero_h1">Tu negocio merece una página <em>a su altura.</em></h1>
+        <p class="hero-text" data-i18n="hero_text">En Vortex Innovation Studio creamos páginas web con carácter propio para negocios que quieren mostrarse mejor y recibir pedidos y reservas sin complicaciones.</p>
         <div class="actions">
-          <a class="btn" href="#portafolio">Ver portafolio</a>
-          <a class="btn ghost" href="#contacto">Escríbenos</a>
+          <a class="btn" href="#portafolio" data-i18n="hero_cta1">Ver portafolio</a>
+          <a class="btn ghost" href="#contacto" data-i18n="hero_cta2">Escríbenos</a>
         </div>
       </div>
     </section>
@@ -307,27 +310,27 @@
     <section class="section" id="quienes-somos">
       <div class="wrap about">
         <div>
-          <p class="eyebrow">QUIÉNES SOMOS</p>
-          <h2>Un estudio pequeño, con cuidado en cada detalle.</h2>
-          <p>Vortex Innovation Studio es un emprendimiento dedicado a diseñar y programar páginas web para negocios: tiendas, restaurantes, barberías, tiendas de regalos y más.</p>
-          <p>Cada página se hace pensando en el negocio y en su cliente. Se ve bien en el celular, carga rápido y lleva al cliente a lo que importa: pedir, reservar o escribirte por WhatsApp.</p>
+          <p class="eyebrow" data-i18n="about_eyebrow">QUIÉNES SOMOS</p>
+          <h2 data-i18n="about_h2">Un estudio pequeño, con cuidado en cada detalle.</h2>
+          <p data-i18n="about_p1">Vortex Innovation Studio es un emprendimiento dedicado a diseñar y programar páginas web para negocios: tiendas, restaurantes, barberías, tiendas de regalos y más.</p>
+          <p data-i18n="about_p2">Cada página se hace pensando en el negocio y en su cliente. Se ve bien en el celular, carga rápido y lleva al cliente a lo que importa: pedir, reservar o escribirte por WhatsApp.</p>
           <div class="count">
             <b>7</b>
-            <span>páginas publicadas<br>para negocios</span>
+            <span data-i18n="about_count">páginas publicadas<br>para negocios</span>
           </div>
         </div>
         <div class="principles">
           <div>
-            <h3>Diseño a la medida</h3>
-            <p>Colores, tipografía y estructura distintos para cada negocio. Nada de plantillas repetidas.</p>
+            <h3 data-i18n="pr1_t">Diseño a la medida</h3>
+            <p data-i18n="pr1_p">Colores, tipografía y estructura distintos para cada negocio. Nada de plantillas repetidas.</p>
           </div>
           <div>
-            <h3>Pensado para el celular</h3>
-            <p>Tus clientes llegan desde el teléfono, así que cada página nace pensada para pantallas pequeñas.</p>
+            <h3 data-i18n="pr2_t">Pensado para el celular</h3>
+            <p data-i18n="pr2_p">Tus clientes llegan desde el teléfono, así que cada página nace pensada para pantallas pequeñas.</p>
           </div>
           <div>
-            <h3>Fácil de administrar</h3>
-            <p>Un panel para que cambies productos, precios y contenido cuando lo necesites.</p>
+            <h3 data-i18n="pr3_t">Fácil de administrar</h3>
+            <p data-i18n="pr3_p">Un panel para que cambies productos, precios y contenido cuando lo necesites.</p>
           </div>
         </div>
       </div>
@@ -337,38 +340,38 @@
       <div class="wrap founder">
         <div class="avatar" aria-hidden="true">JM</div>
         <div>
-          <p class="eyebrow">QUIÉN ESTÁ DETRÁS</p>
+          <p class="eyebrow" data-i18n="f_eyebrow">QUIÉN ESTÁ DETRÁS</p>
           <h2 id="fundador-t">Juan Miguel Ospina Botero</h2>
-          <p class="role">Fundador y programador · Villamaría, Caldas</p>
+          <p class="role" data-i18n="f_role">Fundador y programador · Villamaría, Caldas</p>
           <blockquote>
-            <p>Puedes lograr lo que sea mientras tengas “esa” mentalidad: crea, innova, diseña un plan y ejecuta. Cuenta conmigo para crear lo que quieras para tu negocio.</p>
-            <p>La vida es solo una y tienes que aprovechar cada día al máximo.</p>
+            <p data-i18n="f_q1">Puedes lograr lo que sea mientras tengas “esa” mentalidad: crea, innova, diseña un plan y ejecuta. Cuenta conmigo para crear lo que quieras para tu negocio.</p>
+            <p data-i18n="f_q2">La vida es solo una y tienes que aprovechar cada día al máximo.</p>
           </blockquote>
-          <a class="social" href="https://www.instagram.com/444.0_boter0/" target="_blank" rel="noopener noreferrer" aria-label="Instagram personal de Juan Miguel Ospina Botero">Instagram personal · @444.0_boter0 ↗</a>
+          <a class="social" href="https://www.instagram.com/444.0_boter0/" target="_blank" rel="noopener noreferrer" aria-label="Instagram personal de Juan Miguel Ospina Botero" data-i18n-attr="aria-label:ig_label" data-i18n="f_social">Instagram personal · @444.0_boter0 ↗</a>
         </div>
       </div>
     </section>
 
     <section class="section" id="servicios">
       <div class="wrap">
-        <p class="eyebrow">SERVICIOS</p>
-        <h2>Lo que hacemos por tu negocio.</h2>
+        <p class="eyebrow" data-i18n="s_eyebrow">SERVICIOS</p>
+        <h2 data-i18n="s_h2">Lo que hacemos por tu negocio.</h2>
         <div class="services">
           <div class="svc">
-            <h3>Páginas web a la medida</h3>
-            <p>Diseño propio para tu marca, con las secciones que tu negocio necesita y navegación clara en celular y computador.</p>
+            <h3 data-i18n="s1_t">Páginas web a la medida</h3>
+            <p data-i18n="s1_p">Diseño propio para tu marca, con las secciones que tu negocio necesita y navegación clara en celular y computador.</p>
           </div>
           <div class="svc">
-            <h3>Catálogo y pedidos por WhatsApp</h3>
-            <p>Productos con fotos y precios, carrito y un mensaje de pedido listo para enviar por WhatsApp, con pago en efectivo o Nequi si lo necesitas.</p>
+            <h3 data-i18n="s2_t">Catálogo y pedidos por WhatsApp</h3>
+            <p data-i18n="s2_p">Productos con fotos y precios, carrito y un mensaje de pedido listo para enviar por WhatsApp, con pago en efectivo o Nequi si lo necesitas.</p>
           </div>
           <div class="svc">
-            <h3>Reservas en línea</h3>
-            <p>Tu cliente elige el servicio, el profesional, la fecha y la hora. Tú revisas y apruebas cada solicitud.</p>
+            <h3 data-i18n="s3_t">Reservas en línea</h3>
+            <p data-i18n="s3_p">Tu cliente elige el servicio, el profesional, la fecha y la hora. Tú revisas y apruebas cada solicitud.</p>
           </div>
           <div class="svc">
-            <h3>Panel de administración</h3>
-            <p>Actualiza catálogo, precios y contenido por tu cuenta, sin depender de nadie para cada cambio.</p>
+            <h3 data-i18n="s4_t">Panel de administración</h3>
+            <p data-i18n="s4_p">Actualiza catálogo, precios y contenido por tu cuenta, sin depender de nadie para cada cambio.</p>
           </div>
         </div>
       </div>
@@ -376,84 +379,84 @@
 
     <section class="section" id="precios">
       <div class="wrap">
-        <p class="eyebrow">PRECIOS Y PROCESO</p>
-        <h2>Un precio mensual, claro y sin sorpresas.</h2>
+        <p class="eyebrow" data-i18n="pr_eyebrow">PRECIOS Y PROCESO</p>
+        <h2 data-i18n="pr_h2">Un precio mensual, claro y sin sorpresas.</h2>
 
         <div class="pricing">
           <div class="price-card">
-            <p class="tag">Primer mes</p>
-            <p class="amount"><b>$100.000</b></p>
-            <p class="was">Desde el segundo mes: <b>$120.000</b> mensuales</p>
-            <a class="btn" href="#contacto">Quiero mi página</a>
+            <p class="tag" data-i18n="pr_first">Primer mes</p>
+            <p class="amount"><b data-i18n="pr_amount">$100.000</b></p>
+            <p class="was" data-i18n="pr_was">Desde el segundo mes: <b>$120.000</b> mensuales</p>
+            <a class="btn" href="#contacto" data-i18n="pr_cta">Quiero mi página</a>
           </div>
-          <ul class="included" aria-label="Qué incluye el plan">
-            <li><b>Mantenimiento y acompañamiento</b> mientras tu página esté activa.</li>
-            <li><b>Cambios grandes durante el primer mes.</b> Después se cobran aparte.</li>
-            <li><b>Base de datos incluida</b> en el precio.</li>
-            <li><b>Entrega en menos de una semana.</b></li>
-            <li><b>Contrato</b> que firmamos en la entrega.</li>
-            <li><b>Pagos por Nequi y Bancolombia.</b></li>
+          <ul class="included" aria-label="Qué incluye el plan" data-i18n-attr="aria-label:inc_label">
+            <li data-i18n="inc1"><b>Mantenimiento y acompañamiento</b> mientras tu página esté activa.</li>
+            <li data-i18n="inc2"><b>Cambios grandes durante el primer mes.</b> Después se cobran aparte.</li>
+            <li data-i18n="inc3"><b>Base de datos incluida</b> en el precio.</li>
+            <li data-i18n="inc4"><b>Entrega en menos de una semana.</b></li>
+            <li data-i18n="inc5"><b>Contrato</b> que firmamos en la entrega.</li>
+            <li data-i18n="inc6"><b>Pagos por Nequi y Bancolombia.</b></li>
           </ul>
         </div>
 
-        <h3 class="steps-title">Cómo trabajamos</h3>
+        <h3 class="steps-title" data-i18n="steps_title">Cómo trabajamos</h3>
         <ol class="steps">
-          <li><b>Hablamos de tu negocio</b><span>Me cuentas qué vendes y qué necesitas. Al decidir contratar, se paga un anticipo del 50% del primer mes ($50.000).</span></li>
-          <li><b>Diseño y desarrollo</b><span>Creo tu página a la medida. Tardo menos de una semana.</span></li>
-          <li><b>Entrega y contrato</b><span>Te entrego la página funcionando y firmamos el contrato.</span></li>
-          <li><b>Primer mes y acompañamiento</b><span>Haces los cambios grandes que necesites. Después sigo con el mantenimiento y el acompañamiento.</span></li>
+          <li><b data-i18n="st1_t">Hablamos de tu negocio</b><span data-i18n="st1_p">Me cuentas qué vendes y qué necesitas. Al decidir contratar, se paga un anticipo del 50% del primer mes ($50.000).</span></li>
+          <li><b data-i18n="st2_t">Diseño y desarrollo</b><span data-i18n="st2_p">Creo tu página a la medida. Tardo menos de una semana.</span></li>
+          <li><b data-i18n="st3_t">Entrega y contrato</b><span data-i18n="st3_p">Te entrego la página funcionando y firmamos el contrato.</span></li>
+          <li><b data-i18n="st4_t">Primer mes y acompañamiento</b><span data-i18n="st4_p">Haces los cambios grandes que necesites. Después sigo con el mantenimiento y el acompañamiento.</span></li>
         </ol>
       </div>
     </section>
 
     <section class="section" id="portafolio">
       <div class="wrap">
-        <p class="eyebrow">PORTAFOLIO</p>
-        <h2>Páginas que ya están en línea.</h2>
-        <p class="lead">Siete proyectos de distintos tipos de negocio. Abre cualquiera para verlo funcionando.</p>
+        <p class="eyebrow" data-i18n="po_eyebrow">PORTAFOLIO</p>
+        <h2 data-i18n="po_h2">Páginas que ya están en línea.</h2>
+        <p class="lead" data-i18n="po_lead">Siete proyectos de distintos tipos de negocio. Abre cualquiera para verlo funcionando.</p>
 
         <div class="cards">
           <article class="card">
-            <p class="tag">Tienda</p>
+            <p class="tag" data-i18n="c1_tag">Tienda</p>
             <h3>Para ellas</h3>
-            <p>Tienda de maquillaje y joyas para mujer, con colecciones organizadas y pedidos que se confirman por WhatsApp.</p>
-            <div class="foot"><span>para-ellas.pages.dev</span><a href="https://para-ellas.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Para ellas">VISITAR ↗</a></div>
+            <p data-i18n="c1_p">Tienda de maquillaje y joyas para mujer, con colecciones organizadas y pedidos que se confirman por WhatsApp.</p>
+            <div class="foot"><span>para-ellas.pages.dev</span><a href="https://para-ellas.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Para ellas" data-name="Para ellas" data-i18n-attr="aria-label:visit_label" data-i18n="visit">VISITAR ↗</a></div>
           </article>
           <article class="card">
-            <p class="tag">Catálogo y servicio técnico</p>
+            <p class="tag" data-i18n="c2_tag">Catálogo y servicio técnico</p>
             <h3>Gamebox Videojuegos</h3>
-            <p>Consolas, videojuegos y accesorios con catálogo, página de mantenimiento, horario y ubicación.</p>
-            <div class="foot"><span>gamebox-videojuegos.pages.dev</span><a href="https://gamebox-videojuegos.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Gamebox Videojuegos">VISITAR ↗</a></div>
+            <p data-i18n="c2_p">Consolas, videojuegos y accesorios con catálogo, página de mantenimiento, horario y ubicación.</p>
+            <div class="foot"><span>gamebox-videojuegos.pages.dev</span><a href="https://gamebox-videojuegos.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Gamebox Videojuegos" data-name="Gamebox Videojuegos" data-i18n-attr="aria-label:visit_label" data-i18n="visit">VISITAR ↗</a></div>
           </article>
           <article class="card">
-            <p class="tag">Restaurante</p>
+            <p class="tag" data-i18n="c3_tag">Restaurante</p>
             <h3>La Parrilla del Valle</h3>
-            <p>Menú con platillos destacados, carrito de pedido por WhatsApp y pago en efectivo o Nequi. Página de ejemplo.</p>
-            <div class="foot"><span>pag-restaurantes-ejemplo.pages.dev</span><a href="https://pag-restaurantes-ejemplo.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de La Parrilla del Valle">VISITAR ↗</a></div>
+            <p data-i18n="c3_p">Menú con platillos destacados, carrito de pedido por WhatsApp y pago en efectivo o Nequi. Página de ejemplo.</p>
+            <div class="foot"><span>pag-restaurantes-ejemplo.pages.dev</span><a href="https://pag-restaurantes-ejemplo.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de La Parrilla del Valle" data-name="La Parrilla del Valle" data-i18n-attr="aria-label:visit_label" data-i18n="visit">VISITAR ↗</a></div>
           </article>
           <article class="card">
-            <p class="tag">Tienda</p>
+            <p class="tag" data-i18n="c4_tag">Tienda</p>
             <h3>Urban Rasta Shop</h3>
-            <p>Tienda con verificación de mayoría de edad, colecciones de parafernalia, vapers y ropa, y mapa de ubicación.</p>
-            <div class="foot"><span>urban-126.pages.dev</span><a href="https://urban-126.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Urban Rasta Shop">VISITAR ↗</a></div>
+            <p data-i18n="c4_p">Tienda con verificación de mayoría de edad, colecciones de parafernalia, vapers y ropa, y mapa de ubicación.</p>
+            <div class="foot"><span>urban-126.pages.dev</span><a href="https://urban-126.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Urban Rasta Shop" data-name="Urban Rasta Shop" data-i18n-attr="aria-label:visit_label" data-i18n="visit">VISITAR ↗</a></div>
           </article>
           <article class="card">
-            <p class="tag">Reservas</p>
+            <p class="tag" data-i18n="c5_tag">Reservas</p>
             <h3>NOIR Barber Studio</h3>
-            <p>Barbería con reserva de citas: el cliente elige servicio, barbero, fecha y hora, y el negocio aprueba la solicitud.</p>
-            <div class="foot"><span>noir-barber-671.pages.dev</span><a href="https://noir-barber-671.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de NOIR Barber Studio">VISITAR ↗</a></div>
+            <p data-i18n="c5_p">Barbería con reserva de citas: el cliente elige servicio, barbero, fecha y hora, y el negocio aprueba la solicitud.</p>
+            <div class="foot"><span>noir-barber-671.pages.dev</span><a href="https://noir-barber-671.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de NOIR Barber Studio" data-name="NOIR Barber Studio" data-i18n-attr="aria-label:visit_label" data-i18n="visit">VISITAR ↗</a></div>
           </article>
           <article class="card">
-            <p class="tag">Tienda de regalos</p>
+            <p class="tag" data-i18n="c6_tag">Tienda de regalos</p>
             <h3>Taller de Sentimientos</h3>
-            <p>Cajas sorpresa, desayunos y flores con catálogo, carrito y pedido por WhatsApp.</p>
-            <div class="foot"><span>taller-de-sentimientos.pages.dev</span><a href="https://taller-de-sentimientos.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Taller de Sentimientos">VISITAR ↗</a></div>
+            <p data-i18n="c6_p">Cajas sorpresa, desayunos y flores con catálogo, carrito y pedido por WhatsApp.</p>
+            <div class="foot"><span>taller-de-sentimientos.pages.dev</span><a href="https://taller-de-sentimientos.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de Taller de Sentimientos" data-name="Taller de Sentimientos" data-i18n-attr="aria-label:visit_label" data-i18n="visit">VISITAR ↗</a></div>
           </article>
           <article class="card">
-            <p class="tag">Tienda de ropa</p>
+            <p class="tag" data-i18n="c7_tag">Tienda de ropa</p>
             <h3>hilván</h3>
-            <p>Ropa juvenil por categorías, con envío a todo el país, cambios hasta 30 días y pedido por WhatsApp.</p>
-            <div class="foot"><span>hilvan.pages.dev</span><a href="https://hilvan.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de hilván">VISITAR ↗</a></div>
+            <p data-i18n="c7_p">Ropa juvenil por categorías, con envío a todo el país, cambios hasta 30 días y pedido por WhatsApp.</p>
+            <div class="foot"><span>hilvan.pages.dev</span><a href="https://hilvan.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página de hilván" data-name="hilván" data-i18n-attr="aria-label:visit_label" data-i18n="visit">VISITAR ↗</a></div>
           </article>
         </div>
       </div>
@@ -462,61 +465,61 @@
     <section class="section" id="contacto">
       <div class="wrap contact">
         <div class="contact-info">
-          <p class="eyebrow">CONTACTO</p>
-          <h2>Hablemos de tu <em>página.</em></h2>
-          <p class="lead">Cuéntanos qué vende o qué ofrece tu negocio y te respondemos con ideas y una propuesta.</p>
+          <p class="eyebrow" data-i18n="ct_eyebrow">CONTACTO</p>
+          <h2 data-i18n="ct_h2">Hablemos de tu <em>página.</em></h2>
+          <p class="lead" data-i18n="ct_lead">Cuéntanos qué vende o qué ofrece tu negocio y te respondemos con ideas y una propuesta.</p>
           <dl class="channels">
             <div>
               <dt>WhatsApp</dt>
-              <dd><a href="https://wa.me/573207249502?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" aria-label="Escribir a Vortex Innovation Studio por WhatsApp">320 724 9502 ↗</a></dd>
+              <dd><a href="https://wa.me/573207249502?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" aria-label="Escribir a Vortex Innovation Studio por WhatsApp" data-i18n-attr="href:wa_href;aria-label:wa_label">320 724 9502 ↗</a></dd>
             </div>
             <div>
-              <dt>Correo</dt>
+              <dt data-i18n="ct_mail">Correo</dt>
               <dd>
                 <a href="mailto:vortexinnovation2026@gmail.com">vortexinnovation2026@gmail.com</a>
-                <button class="copy" type="button" id="copyMail" data-copy="vortexinnovation2026@gmail.com">Copiar</button>
+                <button class="copy" type="button" id="copyMail" data-copy="vortexinnovation2026@gmail.com" data-i18n="copy">Copiar</button>
               </dd>
             </div>
             <div>
-              <dt>Instagram personal</dt>
-              <dd><a href="https://www.instagram.com/444.0_boter0/" target="_blank" rel="noopener noreferrer" aria-label="Instagram personal de Juan Miguel Ospina Botero">@444.0_boter0 ↗</a></dd>
+              <dt data-i18n="ct_ig">Instagram personal</dt>
+              <dd><a href="https://www.instagram.com/444.0_boter0/" target="_blank" rel="noopener noreferrer" aria-label="Instagram personal de Juan Miguel Ospina Botero" data-i18n-attr="aria-label:ig_label">@444.0_boter0 ↗</a></dd>
             </div>
             <div>
-              <dt>Ubicación</dt>
+              <dt data-i18n="ct_loc">Ubicación</dt>
               <dd>Villamaría, Caldas, Colombia</dd>
             </div>
           </dl>
         </div>
 
         <form class="form" id="contactForm" novalidate>
-          <h3>Cuéntanos de tu negocio</h3>
+          <h3 data-i18n="fm_title">Cuéntanos de tu negocio</h3>
           <div class="field">
-            <label for="f-name">Tu nombre</label>
+            <label for="f-name" data-i18n="fm_name">Tu nombre</label>
             <input id="f-name" name="name" type="text" maxlength="80" autocomplete="name" required>
           </div>
           <div class="field">
-            <label for="f-business">¿Qué tipo de negocio tienes?</label>
-            <input id="f-business" name="business" type="text" maxlength="100" placeholder="Ej. tienda de ropa, barbería, restaurante">
+            <label for="f-business" data-i18n="fm_biz">¿Qué tipo de negocio tienes?</label>
+            <input id="f-business" name="business" type="text" maxlength="100" placeholder="Ej. tienda de ropa, barbería, restaurante" data-i18n-attr="placeholder:fm_biz_ph">
           </div>
           <div class="field">
-            <label for="f-need">¿Qué necesitas?</label>
+            <label for="f-need" data-i18n="fm_need">¿Qué necesitas?</label>
             <select id="f-need" name="need">
-              <option>Una página web nueva</option>
-              <option>Catálogo y pedidos por WhatsApp</option>
-              <option>Reservas en línea</option>
-              <option>Mejorar una página que ya tengo</option>
-              <option>Otra cosa</option>
+              <option data-i18n="opt1">Una página web nueva</option>
+              <option data-i18n="opt2">Catálogo y pedidos por WhatsApp</option>
+              <option data-i18n="opt3">Reservas en línea</option>
+              <option data-i18n="opt4">Mejorar una página que ya tengo</option>
+              <option data-i18n="opt5">Otra cosa</option>
             </select>
           </div>
           <div class="field">
-            <label for="f-msg">Mensaje</label>
-            <textarea id="f-msg" name="message" rows="4" maxlength="600" placeholder="Cuéntanos brevemente qué quieres lograr"></textarea>
+            <label for="f-msg" data-i18n="fm_msg">Mensaje</label>
+            <textarea id="f-msg" name="message" rows="4" maxlength="600" placeholder="Cuéntanos brevemente qué quieres lograr" data-i18n-attr="placeholder:fm_msg_ph"></textarea>
           </div>
           <div class="form-actions">
-            <button class="btn" type="submit" data-via="whatsapp">Enviar por WhatsApp</button>
-            <button class="btn ghost" type="submit" data-via="email">Enviar por correo</button>
+            <button class="btn" type="submit" data-via="whatsapp" data-i18n="fm_wa">Enviar por WhatsApp</button>
+            <button class="btn ghost" type="submit" data-via="email" data-i18n="fm_mail">Enviar por correo</button>
           </div>
-          <p class="form-note" id="formNote" role="status" aria-live="polite">Se abre tu WhatsApp o tu correo con el mensaje ya escrito. Solo te falta enviarlo.</p>
+          <p class="form-note" id="formNote" role="status" aria-live="polite" data-i18n="fm_note">Se abre tu WhatsApp o tu correo con el mensaje ya escrito. Solo te falta enviarlo.</p>
         </form>
       </div>
     </section>
@@ -525,8 +528,8 @@
   <footer>
     <div class="wrap">
       <a class="brand-foot" href="#inicio">VORTEX</a>
-      <p>Vortex Innovation Studio · Villamaría, Caldas · <a class="foot-link" href="https://www.instagram.com/444.0_boter0/" target="_blank" rel="noopener noreferrer">Instagram personal</a></p>
-      <p>&copy; <span id="year"></span> Vortex Innovation Studio. Todos los derechos reservados.</p>
+      <p>Vortex Innovation Studio · Villamaría, Caldas · <a class="foot-link" href="https://www.instagram.com/444.0_boter0/" target="_blank" rel="noopener noreferrer" data-i18n="ct_ig">Instagram personal</a></p>
+      <p>&copy; <span id="year"></span> Vortex Innovation Studio. <span data-i18n="rights">Todos los derechos reservados.</span></p>
     </div>
   </footer>
 

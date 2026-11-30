@@ -352,3 +352,22 @@ footer p { margin: 0; }
   .steps { grid-template-columns: minmax(0, 1fr); }
 }
 .price-card .was b { color: var(--fg); font-weight: 600; }
+
+/* Selector de idioma */
+.lang-btn {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+.lang-btn:hover { border-color: var(--wine-text); }
+@media (max-width: 799px) {
+  .bar { gap: 10px; }
+  .brand { margin-right: auto; }
+}
