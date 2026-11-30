@@ -12,7 +12,7 @@
     nav_pricing: "Pricing", nav_portfolio: "Portfolio", nav_contact: "Contact",
 
     hero_eyebrow: "WEB DESIGN & DEVELOPMENT",
-    hero_h1: "Your business deserves a website <em>that does it justice.</em>",
+    hero_h1: "Websites for your business <em>that do it justice.</em>",
     hero_text: "At Vortex Innovation Studio we build websites with their own character for businesses that want to look better and take orders and bookings without the hassle.",
     hero_cta1: "See portfolio",
     hero_cta2: "Get in touch",
