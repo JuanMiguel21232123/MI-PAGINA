@@ -5,6 +5,7 @@
   --bg: #0a090a;
   --surface: #121011;
   --line: #2a2427;
+  --line-strong: #7d7378;
   --fg: #efe9e6;
   --muted: #a0969a;
   --wine: #7d1730;
@@ -377,3 +378,10 @@ footer p { margin: 0; }
 .domain-title { font-size: 2rem; }
 .dm-text { margin: 16px 0 0; color: var(--muted); max-width: 60ch; }
 .domain .price-card .was { margin-bottom: 0; }
+
+/* Accesibilidad: contraste de controles, marcadores y enlaces en texto */
+.field input, .field select, .field textarea { border-color: var(--line-strong); }
+.field input::placeholder, .field textarea::placeholder { color: var(--muted); opacity: 1; }
+.btn.ghost, .menu-btn, .lang-btn, .copy { border-color: var(--line-strong); }
+.foot-link { color: var(--fg); border-bottom: 0; text-decoration: underline; text-underline-offset: 3px; }
+.social { border-bottom-color: var(--line-strong); }

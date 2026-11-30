@@ -34,7 +34,7 @@
     f_q1: "You can achieve anything as long as you have “that” mindset: create, innovate, design a plan and execute. Count on me to build whatever you want for your business.",
     f_q2: "You only live once, so make the most of every day.",
     f_social: "Personal Instagram · @444.0_boter0 ↗",
-    ig_label: "Personal Instagram of Juan Miguel Ospina Botero",
+    ig_label: "@444.0_boter0, personal Instagram of Juan Miguel Ospina Botero",
 
     s_eyebrow: "SERVICES",
     s_h2: "What we do for your business.",
@@ -103,7 +103,7 @@
     ct_h2: "Let’s talk about your <em>website.</em>",
     ct_lead: "Tell us what your business sells or offers and we’ll get back to you with ideas and a proposal.",
     wa_href: "https://wa.me/573207249502?text=Hi%2C%20I%27d%20like%20information%20about%20a%20website%20for%20my%20business.",
-    wa_label: "Message Vortex Innovation Studio on WhatsApp",
+    wa_label: "320 724 9502, message Vortex Innovation Studio on WhatsApp",
     ct_mail: "Email",
     ct_ig: "Personal Instagram",
     ct_loc: "Location",
@@ -136,7 +136,7 @@
       subject: "Consulta de {n} (página web)",
       mailFallback: "Si no se abrió tu correo, escríbenos a {m}.",
       waOpened: "Se abrió WhatsApp con tu mensaje. Solo falta enviarlo.",
-      switchLabel: "Switch to English", switchText: "EN"
+      switchLabel: "EN: switch to English", switchText: "EN"
     },
     en: {
       menu: "MENU", close: "CLOSE", copied: "Copied", copy: "Copy",
@@ -145,7 +145,7 @@
       subject: "Inquiry from {n} (website)",
       mailFallback: "If your email app didn't open, write to us at {m}.",
       waOpened: "WhatsApp opened with your message. You just need to send it.",
-      switchLabel: "Cambiar a español", switchText: "ES"
+      switchLabel: "ES: cambiar a español", switchText: "ES"
     }
   };
 
