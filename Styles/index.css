@@ -371,3 +371,9 @@ footer p { margin: 0; }
   .bar { gap: 10px; }
   .brand { margin-right: auto; }
 }
+
+/* Dominio */
+.pricing.domain { margin-top: 72px; }
+.domain-title { font-size: 2rem; }
+.dm-text { margin: 16px 0 0; color: var(--muted); max-width: 60ch; }
+.domain .price-card .was { margin-bottom: 0; }
