@@ -121,6 +121,8 @@
     opt5: "Something else",
     fm_msg: "Message",
     fm_msg_ph: "Briefly tell us what you want to achieve",
+    fm_consent: "I accept the <a href=\"privacidad.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a> and authorize the processing of my data to answer my inquiry.",
+    privacy: "Privacy policy",
     fm_wa: "Send via WhatsApp",
     fm_mail: "Send via email",
     fm_note: "Your WhatsApp or email opens with the message already written. You just need to send it.",
@@ -132,6 +134,7 @@
     es: {
       menu: "MENÚ", close: "CERRAR", copied: "Copiado", copy: "Copiar",
       needName: "Escribe tu nombre para continuar.",
+      needConsent: "Marca la casilla de privacidad para continuar.",
       hi: "Hola, soy {n}.", biz: "Mi negocio: {b}.", need: "Necesito: {x}.",
       subject: "Consulta de {n} (página web)",
       mailFallback: "Si no se abrió tu correo, escríbenos a {m}.",
@@ -141,6 +144,7 @@
     en: {
       menu: "MENU", close: "CLOSE", copied: "Copied", copy: "Copy",
       needName: "Please enter your name to continue.",
+      needConsent: "Please check the privacy box to continue.",
       hi: "Hi, I'm {n}.", biz: "My business: {b}.", need: "I need: {x}.",
       subject: "Inquiry from {n} (website)",
       mailFallback: "If your email app didn't open, write to us at {m}.",
@@ -326,6 +330,7 @@
   document.addEventListener("vxlang", function () {
     note.className = "form-note";
     form.elements.name.removeAttribute("aria-invalid");
+    form.elements.consent.removeAttribute("aria-invalid");
   });
 
   form.addEventListener("submit", function (e) {
@@ -343,6 +348,14 @@
       return;
     }
     form.elements.name.removeAttribute("aria-invalid");
+    if (!form.elements.consent.checked) {
+      form.elements.consent.setAttribute("aria-invalid", "true");
+      form.elements.consent.focus();
+      note.textContent = T("needConsent");
+      note.className = "form-note err";
+      return;
+    }
+    form.elements.consent.removeAttribute("aria-invalid");
     note.className = "form-note";
 
     var lines = [T("hi", { n: name })];
